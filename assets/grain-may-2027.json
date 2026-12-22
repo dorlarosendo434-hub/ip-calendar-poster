@@ -1,0 +1,259 @@
+{
+  "year": 2027,
+  "month": 5,
+  "english_month": "May",
+  "labels": {
+    "1": "劳动节",
+    "2": "廿六",
+    "3": "廿七",
+    "4": "青年节",
+    "5": "廿九",
+    "6": "立夏",
+    "7": "初二",
+    "8": "初三",
+    "9": "初四",
+    "10": "初五",
+    "11": "初六",
+    "12": "初七",
+    "13": "初八",
+    "14": "初九",
+    "15": "初十",
+    "16": "十一",
+    "17": "十二",
+    "18": "十三",
+    "19": "十四",
+    "20": "十五",
+    "21": "小满",
+    "22": "十七",
+    "23": "十八",
+    "24": "十九",
+    "25": "二十",
+    "26": "廿一",
+    "27": "廿二",
+    "28": "廿三",
+    "29": "廿四",
+    "30": "廿五",
+    "31": "廿六"
+  },
+  "kinds": {
+    "1": "festival",
+    "2": "lunar",
+    "3": "lunar",
+    "4": "festival",
+    "5": "lunar",
+    "6": "solar_term",
+    "7": "lunar",
+    "8": "lunar",
+    "9": "lunar",
+    "10": "lunar",
+    "11": "lunar",
+    "12": "lunar",
+    "13": "lunar",
+    "14": "lunar",
+    "15": "lunar",
+    "16": "lunar",
+    "17": "lunar",
+    "18": "lunar",
+    "19": "lunar",
+    "20": "lunar",
+    "21": "solar_term",
+    "22": "lunar",
+    "23": "lunar",
+    "24": "lunar",
+    "25": "lunar",
+    "26": "lunar",
+    "27": "lunar",
+    "28": "lunar",
+    "29": "lunar",
+    "30": "lunar",
+    "31": "lunar"
+  },
+  "days": [
+    {
+      "day": 1,
+      "weekday": 5,
+      "label": "劳动节",
+      "flag": "休"
+    },
+    {
+      "day": 2,
+      "weekday": 6,
+      "label": "廿六",
+      "flag": "休"
+    },
+    {
+      "day": 3,
+      "weekday": 0,
+      "label": "廿七",
+      "flag": "休"
+    },
+    {
+      "day": 4,
+      "weekday": 1,
+      "label": "青年节",
+      "flag": "休"
+    },
+    {
+      "day": 5,
+      "weekday": 2,
+      "label": "廿九",
+      "flag": "休"
+    },
+    {
+      "day": 6,
+      "weekday": 3,
+      "label": "立夏",
+      "flag": ""
+    },
+    {
+      "day": 7,
+      "weekday": 4,
+      "label": "初二",
+      "flag": ""
+    },
+    {
+      "day": 8,
+      "weekday": 5,
+      "label": "初三",
+      "flag": "班"
+    },
+    {
+      "day": 9,
+      "weekday": 6,
+      "label": "初四",
+      "flag": ""
+    },
+    {
+      "day": 10,
+      "weekday": 0,
+      "label": "初五",
+      "flag": ""
+    },
+    {
+      "day": 11,
+      "weekday": 1,
+      "label": "初六",
+      "flag": ""
+    },
+    {
+      "day": 12,
+      "weekday": 2,
+      "label": "初七",
+      "flag": ""
+    },
+    {
+      "day": 13,
+      "weekday": 3,
+      "label": "初八",
+      "flag": ""
+    },
+    {
+      "day": 14,
+      "weekday": 4,
+      "label": "初九",
+      "flag": ""
+    },
+    {
+      "day": 15,
+      "weekday": 5,
+      "label": "初十",
+      "flag": ""
+    },
+    {
+      "day": 16,
+      "weekday": 6,
+      "label": "十一",
+      "flag": ""
+    },
+    {
+      "day": 17,
+      "weekday": 0,
+      "label": "十二",
+      "flag": ""
+    },
+    {
+      "day": 18,
+      "weekday": 1,
+      "label": "十三",
+      "flag": ""
+    },
+    {
+      "day": 19,
+      "weekday": 2,
+      "label": "十四",
+      "flag": ""
+    },
+    {
+      "day": 20,
+      "weekday": 3,
+      "label": "十五",
+      "flag": ""
+    },
+    {
+      "day": 21,
+      "weekday": 4,
+      "label": "小满",
+      "flag": ""
+    },
+    {
+      "day": 22,
+      "weekday": 5,
+      "label": "十七",
+      "flag": ""
+    },
+    {
+      "day": 23,
+      "weekday": 6,
+      "label": "十八",
+      "flag": ""
+    },
+    {
+      "day": 24,
+      "weekday": 0,
+      "label": "十九",
+      "flag": ""
+    },
+    {
+      "day": 25,
+      "weekday": 1,
+      "label": "二十",
+      "flag": ""
+    },
+    {
+      "day": 26,
+      "weekday": 2,
+      "label": "廿一",
+      "flag": ""
+    },
+    {
+      "day": 27,
+      "weekday": 3,
+      "label": "廿二",
+      "flag": ""
+    },
+    {
+      "day": 28,
+      "weekday": 4,
+      "label": "廿三",
+      "flag": ""
+    },
+    {
+      "day": 29,
+      "weekday": 5,
+      "label": "廿四",
+      "flag": ""
+    },
+    {
+      "day": 30,
+      "weekday": 6,
+      "label": "廿五",
+      "flag": ""
+    },
+    {
+      "day": 31,
+      "weekday": 0,
+      "label": "廿六",
+      "flag": ""
+    }
+  ]
+}
