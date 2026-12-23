@@ -1,0 +1,327 @@
+{
+  "year": 2027,
+  "month": 1,
+  "english_month": "January",
+  "labels": {
+    "1": "元旦",
+    "2": "廿五",
+    "3": "廿六",
+    "4": "廿七",
+    "5": "小寒",
+    "6": "廿九",
+    "7": "三十",
+    "8": "腊月",
+    "9": "初二",
+    "10": "初三",
+    "11": "初四",
+    "12": "初五",
+    "13": "初六",
+    "14": "初七",
+    "15": "腊八节",
+    "16": "初九",
+    "17": "初十",
+    "18": "十一",
+    "19": "十二",
+    "20": "大寒",
+    "21": "十四",
+    "22": "十五",
+    "23": "十六",
+    "24": "十七",
+    "25": "十八",
+    "26": "十九",
+    "27": "二十",
+    "28": "廿一",
+    "29": "廿二",
+    "30": "廿三",
+    "31": "廿四"
+  },
+  "kinds": {
+    "1": "festival",
+    "5": "solar_term",
+    "20": "solar_term",
+    "15": "festival"
+  },
+  "days": [
+    {
+      "day": 1,
+      "weekday": 4,
+      "lunar_month": "冬月",
+      "lunar_day": "廿四",
+      "solar_term": "",
+      "festival": "元旦",
+      "festival_type": "solar",
+      "label": "元旦"
+    },
+    {
+      "day": 2,
+      "weekday": 5,
+      "lunar_month": "冬月",
+      "lunar_day": "廿五",
+      "solar_term": "",
+      "festival": "",
+      "label": "廿五"
+    },
+    {
+      "day": 3,
+      "weekday": 6,
+      "lunar_month": "冬月",
+      "lunar_day": "廿六",
+      "solar_term": "",
+      "festival": "",
+      "label": "廿六"
+    },
+    {
+      "day": 4,
+      "weekday": 0,
+      "lunar_month": "冬月",
+      "lunar_day": "廿七",
+      "solar_term": "",
+      "festival": "",
+      "label": "廿七"
+    },
+    {
+      "day": 5,
+      "weekday": 1,
+      "lunar_month": "冬月",
+      "lunar_day": "廿八",
+      "solar_term": "小寒",
+      "festival": "",
+      "label": "小寒"
+    },
+    {
+      "day": 6,
+      "weekday": 2,
+      "lunar_month": "冬月",
+      "lunar_day": "廿九",
+      "solar_term": "",
+      "festival": "",
+      "label": "廿九"
+    },
+    {
+      "day": 7,
+      "weekday": 3,
+      "lunar_month": "冬月",
+      "lunar_day": "三十",
+      "solar_term": "",
+      "festival": "",
+      "label": "三十"
+    },
+    {
+      "day": 8,
+      "weekday": 4,
+      "lunar_month": "腊月",
+      "lunar_day": "初一",
+      "solar_term": "",
+      "festival": "",
+      "label": "腊月"
+    },
+    {
+      "day": 9,
+      "weekday": 5,
+      "lunar_month": "腊月",
+      "lunar_day": "初二",
+      "solar_term": "",
+      "festival": "",
+      "label": "初二"
+    },
+    {
+      "day": 10,
+      "weekday": 6,
+      "lunar_month": "腊月",
+      "lunar_day": "初三",
+      "solar_term": "",
+      "festival": "",
+      "label": "初三"
+    },
+    {
+      "day": 11,
+      "weekday": 0,
+      "lunar_month": "腊月",
+      "lunar_day": "初四",
+      "solar_term": "",
+      "festival": "",
+      "label": "初四"
+    },
+    {
+      "day": 12,
+      "weekday": 1,
+      "lunar_month": "腊月",
+      "lunar_day": "初五",
+      "solar_term": "",
+      "festival": "",
+      "label": "初五"
+    },
+    {
+      "day": 13,
+      "weekday": 2,
+      "lunar_month": "腊月",
+      "lunar_day": "初六",
+      "solar_term": "",
+      "festival": "",
+      "label": "初六"
+    },
+    {
+      "day": 14,
+      "weekday": 3,
+      "lunar_month": "腊月",
+      "lunar_day": "初七",
+      "solar_term": "",
+      "festival": "",
+      "label": "初七"
+    },
+    {
+      "day": 15,
+      "weekday": 4,
+      "lunar_month": "腊月",
+      "lunar_day": "初八",
+      "solar_term": "",
+      "festival": "腊八节",
+      "festival_type": "traditional",
+      "label": "腊八节"
+    },
+    {
+      "day": 16,
+      "weekday": 5,
+      "lunar_month": "腊月",
+      "lunar_day": "初九",
+      "solar_term": "",
+      "festival": "",
+      "label": "初九"
+    },
+    {
+      "day": 17,
+      "weekday": 6,
+      "lunar_month": "腊月",
+      "lunar_day": "初十",
+      "solar_term": "",
+      "festival": "",
+      "label": "初十"
+    },
+    {
+      "day": 18,
+      "weekday": 0,
+      "lunar_month": "腊月",
+      "lunar_day": "十一",
+      "solar_term": "",
+      "festival": "",
+      "label": "十一"
+    },
+    {
+      "day": 19,
+      "weekday": 1,
+      "lunar_month": "腊月",
+      "lunar_day": "十二",
+      "solar_term": "",
+      "festival": "",
+      "label": "十二"
+    },
+    {
+      "day": 20,
+      "weekday": 2,
+      "lunar_month": "腊月",
+      "lunar_day": "十三",
+      "solar_term": "大寒",
+      "festival": "",
+      "label": "大寒"
+    },
+    {
+      "day": 21,
+      "weekday": 3,
+      "lunar_month": "腊月",
+      "lunar_day": "十四",
+      "solar_term": "",
+      "festival": "",
+      "label": "十四"
+    },
+    {
+      "day": 22,
+      "weekday": 4,
+      "lunar_month": "腊月",
+      "lunar_day": "十五",
+      "solar_term": "",
+      "festival": "",
+      "label": "十五"
+    },
+    {
+      "day": 23,
+      "weekday": 5,
+      "lunar_month": "腊月",
+      "lunar_day": "十六",
+      "solar_term": "",
+      "festival": "",
+      "label": "十六"
+    },
+    {
+      "day": 24,
+      "weekday": 6,
+      "lunar_month": "腊月",
+      "lunar_day": "十七",
+      "solar_term": "",
+      "festival": "",
+      "label": "十七"
+    },
+    {
+      "day": 25,
+      "weekday": 0,
+      "lunar_month": "腊月",
+      "lunar_day": "十八",
+      "solar_term": "",
+      "festival": "",
+      "label": "十八"
+    },
+    {
+      "day": 26,
+      "weekday": 1,
+      "lunar_month": "腊月",
+      "lunar_day": "十九",
+      "solar_term": "",
+      "festival": "",
+      "label": "十九"
+    },
+    {
+      "day": 27,
+      "weekday": 2,
+      "lunar_month": "腊月",
+      "lunar_day": "二十",
+      "solar_term": "",
+      "festival": "",
+      "label": "二十"
+    },
+    {
+      "day": 28,
+      "weekday": 3,
+      "lunar_month": "腊月",
+      "lunar_day": "廿一",
+      "solar_term": "",
+      "festival": "",
+      "label": "廿一"
+    },
+    {
+      "day": 29,
+      "weekday": 4,
+      "lunar_month": "腊月",
+      "lunar_day": "廿二",
+      "solar_term": "",
+      "festival": "",
+      "label": "廿二"
+    },
+    {
+      "day": 30,
+      "weekday": 5,
+      "lunar_month": "腊月",
+      "lunar_day": "廿三",
+      "solar_term": "",
+      "festival": "",
+      "label": "廿三"
+    },
+    {
+      "day": 31,
+      "weekday": 6,
+      "lunar_month": "腊月",
+      "lunar_day": "廿四",
+      "solar_term": "",
+      "festival": "",
+      "label": "廿四"
+    }
+  ]
+}

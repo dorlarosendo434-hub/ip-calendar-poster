@@ -1,6 +1,6 @@
 interface:
   display_name: "IP形象月历海报"
-  short_description: "制作水彩或矢量手绘颗粒纸感 IP 月历，也支持城市地标水彩月历"
-  default_prompt: "用 $ip-calendar-poster 根据我上传的角色和风格参考，先做指定年份的 1 月完整样张，确认后继续全年月历。"
+  short_description: "看 8 款月历实图选画风，用角色图、原创主题或城市做单月和全年月历"
+  default_prompt: "我想用 $ip-calendar-poster 做月历，请先展示已有画风的实图和编号，告诉我怎么选、需要提供什么。"
 policy:
   allow_implicit_invocation: true
